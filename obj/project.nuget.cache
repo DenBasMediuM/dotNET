@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "Q2vB91wcQ7g=",
+  "success": true,
+  "projectFilePath": "/Users/denis/обучение/dotNET/UserManagementAPI/UserManagementAPI.csproj",
+  "expectedPackageFiles": [
+    "/var/folders/_5/m17skvpx1g1dqzlwqgzm9cy80000gp/T/cursor-sandbox-cache/0cf194eb7fced15c4900af1633e8d75d/nuget/microsoft.aspnetcore.openapi/9.0.2/microsoft.aspnetcore.openapi.9.0.2.nupkg.sha512",
+    "/var/folders/_5/m17skvpx1g1dqzlwqgzm9cy80000gp/T/cursor-sandbox-cache/0cf194eb7fced15c4900af1633e8d75d/nuget/microsoft.openapi/1.6.17/microsoft.openapi.1.6.17.nupkg.sha512"
+  ],
+  "logs": []
+}
